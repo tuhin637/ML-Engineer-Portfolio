@@ -193,6 +193,15 @@ section{padding:7.5rem 7%;position:relative}
 .tech-tag{font-family:var(--mono);font-size:.55rem;letter-spacing:.06em;text-transform:uppercase;padding:.32rem .8rem;border-radius:3px;background:var(--paper2);border:1px solid var(--line);color:var(--mid);transition:all .25s;cursor:default;font-weight:500}
 .tech-tag:hover{border-color:var(--amber2);color:var(--amber);background:var(--amberlt)}
 
+#certificates{background:var(--paper);padding-top:0}
+.cert-header{margin-bottom:2.2rem}
+.cert-card{display:flex;gap:1.6rem;align-items:flex-start;background:var(--white);border:1px solid var(--line);border-radius:10px;padding:2rem 2.2rem;box-shadow:var(--s1);transition:all .35s ease}
+.cert-card:hover{border-color:var(--amber2);box-shadow:var(--s1),0 10px 26px rgba(180,105,46,.14);transform:translateY(-3px)}
+.cert-icon{width:54px;height:54px;border-radius:8px;background:var(--amberlt);color:var(--amber);display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0}
+.cert-title{font-family:var(--display);font-size:1.15rem;font-weight:700;color:var(--ink);margin-bottom:.35rem;letter-spacing:-.01em}
+.cert-org{font-family:var(--mono);font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);margin-bottom:.8rem}
+.cert-desc{font-size:.88rem;line-height:1.75;color:var(--mid)}
+
 #projects{background:var(--paper2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .proj-header{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:2.4rem;flex-wrap:wrap;gap:1.5rem}
 .proj-count{font-family:var(--mono);font-size:.68rem;letter-spacing:.06em;color:var(--muted);align-self:flex-end;padding-bottom:.5rem}
@@ -341,6 +350,7 @@ footer{background:var(--ink);color:rgba(245,240,227,.45);padding:2rem 7%;display
   <a href="#home" class="mm-link">Home</a>
   <a href="#about" class="mm-link">About</a>
   <a href="#skills" class="mm-link">Skills</a>
+  <a href="#certificates" class="mm-link">Certificates</a>
   <a href="#projects" class="mm-link">Projects</a>
   <a href="#experience" class="mm-link">Experience</a>
   <a href="#contact" class="mm-link">Contact</a>
@@ -354,6 +364,7 @@ footer{background:var(--ink);color:rgba(245,240,227,.45);padding:2rem 7%;display
     <li><a href="#home" class="active">Home</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="#skills">Skills</a></li>
+    <li><a href="#certificates">Certificates</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#contact">Contact</a></li>
@@ -392,7 +403,7 @@ footer{background:var(--ink);color:rgba(245,240,227,.45);padding:2rem 7%;display
         <div class="mini-tag"><span class="dot-b"></span>Research @ <b>DIU</b></div>
       </div>
       <div class="hero-photo-frame">
-        <img src="Tuhin.jpeg" alt="Tuhinuzzaman Tuhin"
+        <img src="profile.jpg.jpeg" alt="Tuhinuzzaman Tuhin"
           onerror="this.style.display='none';document.querySelector('.photo-placeholder').style.display='flex'">
         <div class="photo-placeholder" style="display:none"><i class="fas fa-robot"></i></div>
         <div class="hero-ecg-strip">
@@ -410,7 +421,7 @@ footer{background:var(--ink);color:rgba(245,240,227,.45);padding:2rem 7%;display
     <div class="rv-l">
       <div class="photo-stack">
         <div class="ps-main">
-          <img src="Tuhin.jpeg" alt="Tuhin" onerror="this.style.background='var(--paper2)';this.style.minHeight='380px'">
+          <img src="profile.jpg.jpeg" alt="Tuhin" onerror="this.style.background='var(--paper2)';this.style.minHeight='380px'">
           <div class="ps-tag"><span>ML Engineer</span><span>Dhaka, BD</span></div>
         </div>
       </div>
@@ -456,19 +467,48 @@ footer{background:var(--ink);color:rgba(245,240,227,.45);padding:2rem 7%;display
         <div class="skill-tile"><i class="fas fa-brain"></i><div class="skill-name">TensorFlow</div></div>
         <div class="skill-tile"><i class="fas fa-table"></i><div class="skill-name">Pandas</div></div>
         <div class="skill-tile"><i class="fas fa-square-root-alt"></i><div class="skill-name">NumPy</div></div>
+        <div class="skill-tile"><i class="fas fa-chart-bar"></i><div class="skill-name">Matplotlib</div></div>
+        <div class="skill-tile"><i class="fas fa-chart-area"></i><div class="skill-name">Seaborn</div></div>
         <div class="skill-tile"><i class="fab fa-git-alt"></i><div class="skill-name">Git</div></div>
+        <div class="skill-tile"><i class="fab fa-github"></i><div class="skill-name">GitHub</div></div>
         <div class="skill-tile"><i class="fas fa-book"></i><div class="skill-name">Jupyter</div></div>
         <div class="skill-tile"><i class="fas fa-bolt"></i><div class="skill-name">Streamlit</div></div>
+        <div class="skill-tile"><i class="fas fa-laptop-code"></i><div class="skill-name">VS Code</div></div>
         <div class="skill-tile"><i class="fab fa-google"></i><div class="skill-name">Google Colab</div></div>
       </div>
       <div class="tech-panel">
-        <div class="tech-label">Also working with</div>
+        <div class="tech-label">ML Algorithms</div>
         <div class="tech-tags">
-          <span class="tech-tag">Feature Engineering</span><span class="tech-tag">Data Visualization</span>
-          <span class="tech-tag">NLP</span><span class="tech-tag">Model Evaluation</span>
-          <span class="tech-tag">Cross-Validation</span><span class="tech-tag">Data Preprocessing</span>
+          <span class="tech-tag">Random Forest</span><span class="tech-tag">KNN</span>
+          <span class="tech-tag">XGBoost</span><span class="tech-tag">Decision Tree</span>
+          <span class="tech-tag">SVM</span><span class="tech-tag">Naive Bayes</span>
+          <span class="tech-tag">Logistic Regression</span><span class="tech-tag">RuleNet</span>
         </div>
       </div>
+      <div class="tech-panel" style="margin-top:.9rem">
+        <div class="tech-label">Data Science</div>
+        <div class="tech-tags">
+          <span class="tech-tag">Data Preprocessing</span><span class="tech-tag">Feature Engineering</span>
+          <span class="tech-tag">Model Evaluation</span><span class="tech-tag">Hyperparameter Tuning</span>
+          <span class="tech-tag">Data Visualization</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates">
+  <div class="cert-header rv">
+    <div class="sec-tag"><span class="idx">03 /</span> Certificates</div>
+    <h2 class="sec-h" style="margin-bottom:0">Recognition &amp; <span class="accent">participation.</span></h2>
+  </div>
+  <div class="cert-card rv">
+    <div class="cert-icon"><i class="fas fa-award"></i></div>
+    <div class="cert-body">
+      <div class="cert-title">Certificate of Participation — CRACK DATASET-2024</div>
+      <div class="cert-org">DIU NLP &amp; ML, Daffodil International University</div>
+      <p class="cert-desc">Successfully participated in the Intro University Dataset Contest on "Crack", demonstrating applied skills in NLP and machine learning under a competitive academic setting.</p>
     </div>
   </div>
 </section>
@@ -477,7 +517,7 @@ footer{background:var(--ink);color:rgba(245,240,227,.45);padding:2rem 7%;display
 <section id="projects">
   <div class="proj-header rv">
     <div>
-      <div class="sec-tag"><span class="idx">03 /</span> Featured Projects</div>
+      <div class="sec-tag"><span class="idx">04 /</span> Featured Projects</div>
       <h2 class="sec-h" style="margin-bottom:0">ML solutions I've <span class="accent">built.</span></h2>
     </div>
     <div class="proj-count">3 projects &amp; counting</div>
@@ -492,7 +532,7 @@ footer{background:var(--ink);color:rgba(245,240,227,.45);padding:2rem 7%;display
       </div>
       <div class="card-body">
         <div class="card-title">Heart Disease Prediction</div>
-        <div class="card-desc">Advanced web-based predictive system implementing 8 different ML algorithms with comprehensive performance comparison and real-time deployment.</div>
+        <div class="card-desc">Web-based predictive system implementing 8 ML algorithms — Random Forest, KNN, XGBoost, RuleNet, Decision Tree, SVM, Naive Bayes, Logistic Regression — with comprehensive performance comparison, deployed using Streamlit.</div>
         <div class="card-tags">
           <span class="ctag">Python</span><span class="ctag">Scikit-learn</span><span class="ctag">Streamlit</span><span class="ctag">Pandas</span><span class="ctag">NumPy</span>
         </div>
@@ -534,7 +574,7 @@ footer{background:var(--ink);color:rgba(245,240,227,.45);padding:2rem 7%;display
 <!-- EXPERIENCE -->
 <section id="experience">
   <div class="exp-header rv">
-    <div class="sec-tag"><span class="idx">04 /</span> Experience</div>
+    <div class="sec-tag"><span class="idx">05 /</span> Experience</div>
     <h2 class="sec-h">Research &amp; <span class="accent">Journey.</span></h2>
   </div>
   <div class="ecg-divider rv"><svg viewBox="0 0 1200 44" preserveAspectRatio="none"><path d="M0 22 L520 22 L540 4 L560 40 L580 22 L1200 22" fill="none" stroke="#00C97A" stroke-width="1.5"/></svg></div>
@@ -549,10 +589,9 @@ footer{background:var(--ink);color:rgba(245,240,227,.45);padding:2rem 7%;display
     </div>
     <div class="exp-divider"></div>
     <ul class="exp-list">
-      <li>Conducted cutting-edge machine learning research with focus on experimentation and performance evaluation.</li>
-      <li>Developed reproducible research workflows using Python and modern ML frameworks.</li>
-      <li>Led comprehensive data preprocessing, model training, and result analysis for academic research projects.</li>
-      <li>Collaborated with the research team to publish findings and advance ML methodologies.</li>
+      <li>Conducted machine learning research with a focus on experimentation and performance evaluation.</li>
+      <li>Developed reproducible research workflows using Python.</li>
+      <li>Supported data preprocessing, model training, and result analysis for academic research projects.</li>
     </ul>
   </div>
 </section>
@@ -561,7 +600,7 @@ footer{background:var(--ink);color:rgba(245,240,227,.45);padding:2rem 7%;display
 <section id="contact">
   <div class="contact-layout">
     <div class="rv-l">
-      <div class="sec-tag"><span class="idx">05 /</span> Let's Connect</div>
+      <div class="sec-tag"><span class="idx">06 /</span> Let's Connect</div>
       <h2 class="contact-headline">Ready to <span class="accent">collaborate?</span></h2>
       <p class="contact-sub">Looking to build something with ML, or just want to talk data? I'd love to hear from you.</p>
       <div class="contact-items">
